@@ -1,0 +1,72 @@
+{
+ "total": 68.0,
+ "voice": [
+  [
+   "p_friday.wav",
+   10.2,
+   "phone"
+  ],
+  [
+   "p_surgery.wav",
+   12.95,
+   "phone"
+  ],
+  [
+   "p_hospital.wav",
+   15.45,
+   "phone"
+  ],
+  [
+   "p_when.wav",
+   17.7,
+   "phone"
+  ],
+  [
+   "p_arrive.wav",
+   19.7,
+   "phone"
+  ],
+  [
+   "p_tomorrow.wav",
+   22.65,
+   "phone"
+  ],
+  [
+   "p_meet.wav",
+   25.4,
+   "phone"
+  ],
+  [
+   "p_noon.wav",
+   28.15,
+   "phone"
+  ],
+  [
+   "p_goodmorning.wav",
+   43.35,
+   "phone"
+  ]
+ ],
+ "taps": [],
+ "whoosh": [
+  8.0,
+  21.5,
+  29.5,
+  34.3,
+  41.8,
+  45.0,
+  52.0,
+  56.0
+ ],
+ "pops": [
+  10.2,
+  12.95,
+  15.45,
+  17.7,
+  19.7,
+  22.65,
+  25.4,
+  28.15,
+  43.35
+ ]
+}
