@@ -1,0 +1,47 @@
+[
+ {
+  "file": "p_friday.wav",
+  "text": "friday",
+  "at_seconds": 10.2
+ },
+ {
+  "file": "p_surgery.wav",
+  "text": "surgery",
+  "at_seconds": 12.95
+ },
+ {
+  "file": "p_hospital.wav",
+  "text": "hospital",
+  "at_seconds": 15.45
+ },
+ {
+  "file": "p_when.wav",
+  "text": "when",
+  "at_seconds": 17.7
+ },
+ {
+  "file": "p_arrive.wav",
+  "text": "arrive",
+  "at_seconds": 19.7
+ },
+ {
+  "file": "p_tomorrow.wav",
+  "text": "tomorrow",
+  "at_seconds": 22.65
+ },
+ {
+  "file": "p_meet.wav",
+  "text": "meet",
+  "at_seconds": 25.4
+ },
+ {
+  "file": "p_noon.wav",
+  "text": "noon",
+  "at_seconds": 28.15
+ },
+ {
+  "file": "p_goodmorning.wav",
+  "text": "good morning",
+  "at_seconds": 43.35
+ }
+]
