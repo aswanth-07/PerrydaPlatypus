@@ -33,6 +33,7 @@ import androidx.compose.animation.slideOutVertically
 import androidx.compose.animation.togetherWith
 import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.ExperimentalFoundationApi
+import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
 import androidx.compose.foundation.clickable
@@ -102,6 +103,7 @@ import androidx.compose.material3.IconButtonDefaults
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.ModalBottomSheet
 import androidx.compose.material3.OutlinedButton
+import androidx.compose.material3.OutlinedIconButton
 import androidx.compose.material3.OutlinedTextField
 import androidx.compose.material3.SegmentedButton
 import androidx.compose.material3.SegmentedButtonDefaults
@@ -748,11 +750,14 @@ private fun ReplyForSigner(
                 horizontalArrangement = Arrangement.SpaceBetween,
                 verticalAlignment = Alignment.CenterVertically,
             ) {
-                Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                    OutlinedButton(onClick = { flipped = !flipped }, modifier = Modifier.heightIn(min = 48.dp)) {
-                        Icon(Icons.Rounded.ScreenRotation, null, tint = Palette.Reply)
-                        Spacer(Modifier.width(6.dp))
-                        Text(stringResource(R.string.talk_rotate), color = Palette.Reply)
+                // The left group yields width to Done, so Done's label never wraps letter by letter on a narrow phone.
+                Row(Modifier.weight(1f, fill = false), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                    OutlinedIconButton(
+                        onClick = { flipped = !flipped },
+                        modifier = Modifier.size(48.dp),
+                        border = BorderStroke(1.dp, Palette.Reply.copy(alpha = 0.65f)),
+                    ) {
+                        Icon(Icons.Rounded.ScreenRotation, stringResource(R.string.talk_rotate), tint = Palette.Reply)
                     }
                     if (hasSigns) {
                         Row(
@@ -781,7 +786,10 @@ private fun ReplyForSigner(
                         }
                     }
                 }
-                Button(onClick = onClose, modifier = Modifier.heightIn(min = 48.dp)) { Text(stringResource(R.string.talk_done)) }
+                Spacer(Modifier.width(8.dp))
+                Button(onClick = onClose, modifier = Modifier.heightIn(min = 48.dp)) {
+                    Text(stringResource(R.string.talk_done), maxLines = 1, softWrap = false)
+                }
             }
         }
     }
